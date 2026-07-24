@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+lxml
+ddgs
+ollama
+anthropic
+openai
+groq
+google-genai

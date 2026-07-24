@@ -1,0 +1,236 @@
+:root {
+    --bg: #f3f6f4;
+    --ink: #1c2b24;
+    --muted: #5b6b63;
+    --card: #ffffff;
+    --line: #d5ddd8;
+    --accent: #0f6b4c;
+    --accent-soft: #e6f3ed;
+    --danger: #8b2e2e;
+    --topbar: #12382c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    color: var(--ink);
+    background:
+        radial-gradient(circle at top left, #dceee4 0%, transparent 40%),
+        linear-gradient(180deg, #eef3f0, var(--bg));
+    min-height: 100vh;
+}
+
+.topbar {
+    background: var(--topbar);
+    color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    box-shadow: 0 1px 0 rgba(0,0,0,.12);
+}
+
+.topbar-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.menu {
+    display: flex;
+    gap: 0.35rem;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: #d7ebe2;
+    text-decoration: none;
+    padding: 0.4rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.95rem;
+}
+
+.menu a:hover { background: rgba(255,255,255,.1); color: #fff; }
+.menu a.active { background: rgba(255,255,255,.16); color: #fff; font-weight: 600; }
+
+main {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 1.75rem 1.25rem 3rem;
+}
+
+main.wide { max-width: 1280px; }
+
+h1 {
+    margin: 0 0 0.35rem;
+    font-size: 1.7rem;
+    letter-spacing: -0.02em;
+}
+
+.sub {
+    margin: 0 0 1.5rem;
+    color: var(--muted);
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin-bottom: 1.25rem;
+}
+
+label {
+    display: block;
+    font-size: 0.85rem;
+    margin-bottom: 0.35rem;
+    color: var(--muted);
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    margin-bottom: 0.9rem;
+    font: inherit;
+    background: #fff;
+}
+
+button, .btn {
+    background: var(--accent);
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    padding: 0.7rem 1.1rem;
+    font: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+button:hover, .btn:hover { filter: brightness(1.05); }
+
+.btn-secondary {
+    background: #5b6b63;
+}
+
+.btn-row {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.msg {
+    padding: 0.75rem 0.9rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    background: var(--accent-soft);
+    color: var(--accent);
+}
+
+.err {
+    background: #f8eaea;
+    color: var(--danger);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+th, td {
+    text-align: left;
+    padding: 0.55rem 0.45rem;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+}
+
+th {
+    color: var(--muted);
+    font-weight: 600;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    background: #fff;
+}
+
+td { max-width: 220px; word-break: break-word; }
+
+.meta { color: var(--muted); font-size: 0.85rem; }
+
+code {
+    background: #eef2f0;
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.search-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem 1rem;
+}
+
+.search-grid .full { grid-column: 1 / -1; }
+
+.search-grid label { margin-bottom: 0.25rem; }
+.search-grid input,
+.search-grid select { margin-bottom: 0; }
+
+.pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.pager a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.stats {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+}
+
+.stat {
+    background: var(--accent-soft);
+    color: var(--accent);
+    border-radius: 8px;
+    padding: 0.55rem 0.8rem;
+    font-size: 0.9rem;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.15rem 0.45rem;
+    border-radius: 999px;
+    background: #eef2f0;
+    font-size: 0.8rem;
+}

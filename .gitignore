@@ -1,0 +1,31 @@
+# Python
+myenv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets / local env
+.env
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Runtime / local DBs and logs (keep schema + import scripts)
+*.log
+web/data/*.db
+web/data/*.db-*
+data/*.db
+data/*.db-*
+!data/.gitkeep
+!web/data/.gitkeep
+
+# Output artifacts
+output/
